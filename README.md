@@ -7,3 +7,4 @@ Free, private meeting notes for Windows. Local transcription, instant notes, no 
 This repository holds the website and the installers. Installed apps get their updates from its releases.
 
 Found a bug? [Open an issue](https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/issues). Issues are public, so don't include meeting content.
+
