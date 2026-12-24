@@ -39,7 +39,8 @@ loadLatestRelease();
   const captions = {
     home: "Your meetings, grouped by day. Ask anything from the bar at the bottom.",
     notes: "Enhanced notes by your own Claude or Codex. Click 🔍 on any bullet to see where it was said.",
-    transcript: "A live, local transcript with speakers and timestamps. Your audio never leaves your PC.",
+    edit: "Not quite right? Edit the notes like a document.",
+    transcript: "Rename speakers, correct a line or play the recording from there. Your audio never leaves your PC.",
     ask: "Ask across all your meetings and get answers that cite the transcript.",
     todos: "Every \"I'll do that\" collected in one list, with owners and due dates.",
   };

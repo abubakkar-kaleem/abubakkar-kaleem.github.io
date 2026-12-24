@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="NwdcYzJbve68itQMSaGCcfqu0-4-nxVm-D5I45BcFVI" />
   <title>MeetMind AI – Free AI Meeting Notes &amp; Transcription for Windows (Private, No Bot)</title>
-  <meta name="description" content="Free AI meeting notetaker for Windows. Records Teams, Zoom and Google Meet calls without a bot, transcribes locally with Whisper, and writes notes with Claude or ChatGPT. No API keys, no telemetry." />
+  <meta name="description" content="Free AI meeting notetaker for Windows. Records Teams, Zoom and Google Meet calls without a bot, transcribes locally with Whisper, and writes notes you can edit, with Claude or ChatGPT. No API keys, no telemetry." />
   <meta name="keywords" content="AI meeting notes, meeting transcription, AI notetaker, Windows, Whisper, local transcription, private, Teams, Zoom, Google Meet, Otter alternative, Granola alternative, Meetily alternative" />
   <meta name="author" content="Muhammad Abubakkar Kaleem" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -31,7 +31,8 @@
     "description": "Free AI meeting notetaker for Windows with local transcription and notes with evidence. No API keys, no telemetry.",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Windows 11",
-    "softwareVersion": "0.1.5",
+    "softwareVersion": "0.1.6",
+    "featureList": "Local transcription, AI meeting notes with evidence, editable notes and transcript, speaker names, recording playback, note styles, todos, questions across meetings, share links, export",
     "downloadUrl": "https://abubakkar-kaleem.github.io/meetmind-ai/#download",
     "screenshot": "https://abubakkar-kaleem.github.io/meetmind-ai/assets/screens/notes.png",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -49,6 +50,7 @@
       <nav class="nav-links" aria-label="Main">
         <a href="#demo">Demo</a>
         <a href="#features">Features</a>
+        <a href="#new">What's new</a>
         <a href="#how">How it works</a>
         <a href="#privacy">Privacy</a>
         <a href="#faq">FAQ</a>
@@ -78,6 +80,7 @@
           <div class="demo-tabs" role="tablist" aria-label="Interactive demo">
             <button role="tab" class="demo-tab active" data-shot="home" aria-selected="true"><span>🏠</span>Home</button>
             <button role="tab" class="demo-tab" data-shot="notes" aria-selected="false"><span>✨</span>AI notes</button>
+            <button role="tab" class="demo-tab" data-shot="edit" aria-selected="false"><span>✏️</span>Edit</button>
             <button role="tab" class="demo-tab" data-shot="transcript" aria-selected="false"><span>📝</span>Transcript</button>
             <button role="tab" class="demo-tab" data-shot="ask" aria-selected="false"><span>💬</span>Ask</button>
             <button role="tab" class="demo-tab" data-shot="todos" aria-selected="false"><span>✅</span>Todos</button>
@@ -90,7 +93,8 @@
             <div class="window-body">
               <img class="shot active" data-shot="home" src="assets/screens/home.png" alt="Home: meetings grouped by day with an Ask bar" width="1440" height="900" />
               <img class="shot" data-shot="notes" src="assets/screens/notes.png" alt="Enhanced notes with topic sections and evidence on every bullet" width="1440" height="900" loading="lazy" />
-              <img class="shot" data-shot="transcript" src="assets/screens/transcript.png" alt="Transcript with speakers and timestamps" width="1440" height="900" loading="lazy" />
+              <img class="shot" data-shot="edit" src="assets/screens/edit.png" alt="Editing meeting notes: topics, bullets and sub-points" width="1440" height="900" loading="lazy" />
+              <img class="shot" data-shot="transcript" src="assets/screens/transcript.png" alt="Transcript with speaker names, a bookmark and the recording player" width="1440" height="900" loading="lazy" />
               <img class="shot" data-shot="ask" src="assets/screens/ask.png" alt="Ask across meetings with an AI answer and sources" width="1440" height="900" loading="lazy" />
               <img class="shot" data-shot="todos" src="assets/screens/todos.png" alt="Todos collected from meetings" width="1440" height="900" loading="lazy" />
               <img class="popup-float" src="assets/screens/popup.png" alt="Take notes popup" width="300" height="172" loading="lazy" />
@@ -129,7 +133,22 @@
           <article class="card">
             <div class="icon">&#x1F50E;</div>
             <h3>Notes with evidence</h3>
-            <p>Every bullet links to the transcript lines it came from. Items that the transcript doesn't support are dropped automatically.</p>
+            <p>Every AI note links to the transcript lines it came from. Items that the transcript doesn't support are dropped automatically.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x270F;&#xFE0F;</div>
+            <h3>Edit everything</h3>
+            <p>Change the notes like a document, correct a transcript line and turn "Them" into a real name. MeetMind asks before anything replaces your edits.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x25B6;&#xFE0F;</div>
+            <h3>Hear it again</h3>
+            <p>Click play on any transcript line and listen from that moment. Bookmark key moments while you record and jump back to them.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F3A8;</div>
+            <h3>Notes in your style</h3>
+            <p>Stand-up, interview, one-on-one, customer meeting and more. Rewrite the notes in another style after the meeting with Claude or ChatGPT.</p>
           </article>
           <article class="card">
             <div class="icon">&#x2728;</div>
@@ -142,26 +161,42 @@
             <p>Ask questions across all your meetings and get answers with citations, or draft a follow-up email in one click.</p>
           </article>
           <article class="card">
-            <div class="icon">&#x1F514;</div>
-            <h3>Never miss a meeting</h3>
-            <p>When a meeting app starts using your mic, a small popup asks "Take notes?". It never starts recording on its own.</p>
-          </article>
-          <article class="card">
             <div class="icon">&#x2705;</div>
             <h3>Todos &amp; decisions</h3>
             <p>Next steps, owners, due dates, decisions and open questions are pulled out of every meeting and collected in one list.</p>
           </article>
           <article class="card">
-            <div class="icon">&#x1F4E4;</div>
-            <h3>Export anywhere</h3>
-            <p>Markdown, text, HTML, JSON, CSV, SRT and VTT exports, plus full backups you can restore. Your data is never locked in.</p>
+            <div class="icon">&#x1F514;</div>
+            <h3>Never miss a meeting</h3>
+            <p>A small popup asks "Take notes?" when a meeting app uses your mic. It never records on its own, and it stops by itself when the call ends.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F517;</div>
+            <h3>Share with your team</h3>
+            <p>Copy a link that opens the notes in any browser. The notes are inside the link, so nothing is uploaded. Anyone with the link can read them.</p>
           </article>
           <article class="card">
             <div class="icon">&#x1F4C2;</div>
-            <h3>Import recordings</h3>
-            <p>Drop in WAV, MP3, M4A, MP4, MKV and more, up to 12 hours long, and get the same transcript and notes.</p>
+            <h3>Your files, your folders</h3>
+            <p>Import audio and video, export to Markdown, HTML, CSV, SRT and more, and keep readable copies in a folder you choose, such as OneDrive.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="new" class="section whats-new">
+      <div class="container">
+        <h2>New in version 0.1.6</h2>
+        <p class="section-lead">AI gets things wrong sometimes. Now you can fix them in seconds.</p>
+        <ul class="checks">
+          <li><strong>Edit the notes.</strong> Change, add or remove topics and bullets.</li>
+          <li><strong>Name the speakers.</strong> Rename "Them" once and it changes in the whole meeting.</li>
+          <li><strong>Correct the transcript.</strong> Fix a misheard word right on the line.</li>
+          <li><strong>Play the recording.</strong> Listen from any line to check what was said.</li>
+          <li><strong>Change the note style.</strong> Turn a general summary into stand-up or interview notes.</li>
+          <li><strong>Find your bookmarks.</strong> Moments you marked while recording are on the meeting page.</li>
+        </ul>
+        <p class="new-more"><a href="https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/releases" target="_blank" rel="noopener">See all versions</a></p>
       </div>
     </section>
 
@@ -248,6 +283,14 @@
         <details>
           <summary>Which meeting apps does it work with?</summary>
           <p>Any of them. MeetMind records your microphone and the sound your PC plays, so it works with Microsoft Teams, Zoom, Google Meet, Slack, Discord, phone apps and in-person meetings.</p>
+        </details>
+        <details>
+          <summary>What if the notes or the transcript are wrong?</summary>
+          <p>Fix them in the app. You can edit the notes, correct any transcript line, rename the speakers and play the recording from a line to check what was really said.</p>
+        </details>
+        <details>
+          <summary>Can I share the notes with people who don't have MeetMind?</summary>
+          <p>Yes. <strong>Share</strong> copies a link that opens in any browser. The notes are stored inside the link itself, so nothing is uploaded. Anyone who has the link can read them, and a link can't be taken back.</p>
         </details>
         <details>
           <summary>Does a bot join my call?</summary>

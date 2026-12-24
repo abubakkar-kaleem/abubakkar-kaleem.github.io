@@ -148,6 +148,10 @@ h1 em { color: var(--accent); }
 .checks li::before { content: "\2713"; position: absolute; left: 18px; top: 15px; color: var(--accent); font-weight: 700; }
 .checks strong { color: var(--fg); }
 
+.whats-new { padding-top: 0; }
+.whats-new .checks { grid-template-columns: 1fr 1fr; }
+.new-more { margin: 24px 0 0; text-align: center; }
+
 .download { text-align: center; }
 .download > img { border-radius: 18px; margin-bottom: 10px; }
 .download .section-lead { margin-bottom: 28px; }
@@ -178,7 +182,7 @@ h1 em { color: var(--accent); }
 
 @media (max-width: 900px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .steps { grid-template-columns: 1fr; }
+  .steps, .whats-new .checks { grid-template-columns: 1fr; }
   .privacy { grid-template-columns: 1fr; gap: 28px; }
   .demo { padding: 20px 14px 16px; }
 }

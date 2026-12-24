@@ -67,6 +67,15 @@ MeetMind transcribes **while** you talk. When you press Stop, the transcript is 
 ### 🔎 Notes with evidence
 Topic sections, decisions, next steps and open questions. Click 🔍 on a bullet to see the exact transcript lines. Anything the transcript doesn't support is dropped.
 
+### ✏️ Edit everything
+Edit the notes like a document, correct a transcript line and rename the speakers. MeetMind asks before anything replaces your edits.
+
+### ▶️ Hear it again
+Play the recording from any transcript line. Bookmark key moments while recording and jump back to them.
+
+### 🎨 Notes in your style
+Rewrite the notes as a stand-up, interview, one-on-one and more after the meeting, with Claude or ChatGPT.
+
 ### ✨ Your AI, no API keys
 For richer *Enhanced notes*, MeetMind asks the **Claude Code** or **Codex** app you're already signed in to, using your own subscription.
 
@@ -109,7 +118,7 @@ New versions install themselves (signed and verified), never during a recording.
 <td width="50%"><img src="assets/screens/notes.png" alt="Enhanced notes with topic sections and evidence" /><p align="center"><b>Enhanced notes</b> with evidence on every bullet</p></td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/screens/transcript.png" alt="Transcript with speakers and timestamps" /><p align="center"><b>Transcript</b> with speakers and timestamps</p></td>
+<td width="50%"><img src="assets/screens/transcript.png" alt="Transcript with speaker names, a bookmark and the recording player" /><p align="center"><b>Transcript</b> with speaker names and playback</p></td>
 <td width="50%"><img src="assets/screens/ask.png" alt="Ask across meetings with sources" /><p align="center"><b>Ask</b> across meetings, with sources</p></td>
 </tr>
 <tr>
