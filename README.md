@@ -1,10 +1,5 @@
-# MeetMind AI
+# MeetMind AI downloads
 
-Free, private meeting notes for Windows. Local transcription, instant notes, no API keys, no telemetry.
+**➡️ Looking for MeetMind AI? See [meetmind-ai-website](https://github.com/abubakkar-kaleem/meetmind-ai-website) or the [website](https://abubakkar-kaleem.github.io/meetmind-ai/).**
 
-**[Download and learn more on the website](https://abubakkar-kaleem.github.io/meetmind-ai/)** · [Privacy](https://abubakkar-kaleem.github.io/meetmind-ai/privacy/)
-
-This repository holds the website and the installers. Installed apps get their updates from its releases.
-
-Found a bug? [Open an issue](https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/issues). Issues are public, so don't include meeting content.
-
+This repository only hosts the website files and the installers that the app updates from.

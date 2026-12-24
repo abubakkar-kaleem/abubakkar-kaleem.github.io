@@ -3,7 +3,6 @@
 const REPO = "abubakkar-kaleem/abubakkar-kaleem.github.io";
 const REPO_URL = `https://github.com/${REPO}`;
 
-document.querySelectorAll("[data-issues-link]").forEach((a) => (a.href = `${REPO_URL}/issues`));
 document.querySelectorAll("[data-checksum-link]").forEach((a) => (a.href = `${REPO_URL}/releases/latest/download/SHA256SUMS.txt`));
 
 async function loadLatestRelease() {
