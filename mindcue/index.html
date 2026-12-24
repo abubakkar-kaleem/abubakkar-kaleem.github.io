@@ -10,41 +10,48 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abubakkar-kaleem.github.io/mindcue/">
 <link rel="canonical" href="https://abubakkar-kaleem.github.io/mindcue/">
+<meta property="og:site_name" content="MindCue">
+<meta property="og:image" content="https://abubakkar-kaleem.github.io/mindcue/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The MindCue window over a video call, showing a short answer to a question">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Muhammad Abubakkar Kaleem">
 <meta name="theme-color" content="#0c2b29">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MindCue","url":"https://abubakkar-kaleem.github.io/mindcue/","description":"A Windows call copilot that hears the question and shows a short answer you can say in your own voice.","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","screenshot":"https://abubakkar-kaleem.github.io/mindcue/assets/call.webp","author":{"@type":"Person","name":"Muhammad Abubakkar Kaleem","url":"https://github.com/abubakkar-kaleem"}}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero">
   <nav class="wrap" aria-label="Main">
     <a class="brand" href="#main"><img src="icon.svg" alt="" width="32" height="32">MindCue</a>
-    <div class="links"><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a class="nav-cta" href="#access">Request access</a></div>
+    <div class="links"><a href="#demo">Demo</a><a href="#tour">Tour</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#faq">Questions</a><a class="nav-cta" href="#access">Request access</a></div>
   </nav>
-  <div class="wrap hero-grid" id="main">
+  <div class="wrap hero-text" id="main">
+    <h1>The right answer at the right time.</h1>
     <div>
-      <h1>The right answer at the right time.</h1>
       <p class="lead">MindCue sits beside your call. When someone asks you a question, it shows one to three short lines you could say, built from your own profile and notes.</p>
-      <p class="actions"><a class="button" href="mailto:contact.abubakkarkaleem@gmail.com?subject=MindCue%20access">Request access</a></p>
+      <p class="actions"><a class="button" href="mailto:contact.abubakkarkaleem@gmail.com?subject=MindCue%20access">Request access</a> <a class="button quiet" href="#demo">Watch the demo</a></p>
       <p class="fine">For Windows. Shared personally with a small group, by invitation.</p>
     </div>
-    <figure>
-      <div class="call">
-        <p class="said"><b>Them</b>How is the export feature going? Any blockers?</p>
-        <div class="card">
-          <div class="card-top"><span class="dot"></span>Listening<span class="time">12:04</span></div>
-          <p class="label">Say this</p>
-          <p class="answer">The export works end to end. I&rsquo;m finishing the large-file tests today. No blockers, but I&rsquo;d like a review by Thursday.</p>
-          <div class="chips"><span>Shorter</span><span>Explain</span><span>Example</span><span>Copy</span></div>
-          <p class="ai">AI-generated. Check before you rely on it.</p>
-        </div>
-      </div>
-      <figcaption>Illustration with made-up content</figcaption>
-    </figure>
   </div>
 </header>
 
 <main>
+  <section id="demo" class="demo">
+    <figure class="wrap">
+      <video controls muted playsinline preload="none" poster="assets/call.webp" width="1600" height="900" aria-describedby="demo-text">
+        <source src="assets/demo.mp4" type="video/mp4">
+        <a href="assets/demo.mp4">Watch the MindCue demo</a>
+      </video>
+      <figcaption id="demo-text">One minute, no sound. This is the real app on a made-up call, with sample answers: two questions in a standup, the recap afterwards, and a question typed by hand.</figcaption>
+    </figure>
+  </section>
+
   <section id="how" class="wrap">
     <h2>From question to answer, during the call</h2>
     <ol class="steps">
@@ -54,16 +61,44 @@
     </ol>
   </section>
 
+  <section id="tour" class="tour">
+    <div class="wrap">
+      <h2>Before, during and after the call</h2>
+      <div class="stop">
+        <div><h3>What you could say, in big readable text</h3><p>The answer sits right beside your call. A new question waits until you&rsquo;ve finished reading. Click for a shorter version, an explanation or an example, or pin the answer so it stays.</p></div>
+        <img class="close" src="assets/overlay.webp" width="777" height="579" loading="lazy" alt="The MindCue window: the question, a short answer in large text, and the buttons Shorter, Explain, Example, Pin and Copy">
+      </div>
+      <div class="stop flip">
+        <div><h3>The whole conversation, with names</h3><p>Follow the transcript next to every question and answer. MindCue can tell voices apart, and you can give them names afterwards.</p></div>
+        <a href="assets/live.webp"><img src="assets/live.webp" width="1600" height="1000" loading="lazy" alt="The Live page during a call: the transcript with speaker names on the left, questions and answers on the right"></a>
+      </div>
+      <div class="stop">
+        <div><h3>A recap when you hang up</h3><p>Summary, action items, decisions and a follow-up email. Export the call to Word or Markdown, or search it months later.</p></div>
+        <a href="assets/recap.webp"><img src="assets/recap.webp" width="1600" height="1000" loading="lazy" alt="A finished call: summary, action items, decisions, transcript and answers"></a>
+      </div>
+      <div class="stop flip">
+        <div><h3>Answers built from what you do</h3><p>Fill in your role, projects and standup notes once. That is why the answers sound like you, and not like a search result.</p></div>
+        <a href="assets/profile.webp"><img src="assets/profile.webp" width="1600" height="1000" loading="lazy" alt="The profile page with name, role, skills, current projects and standup notes"></a>
+      </div>
+      <div class="stop">
+        <div><h3>Ask when nobody is calling</h3><p>Type any question, with or without a call, and get an answer you could say out loud.</p></div>
+        <a href="assets/ask.webp"><img src="assets/ask.webp" width="1600" height="1000" loading="lazy" alt="The Ask page with two questions and their answers"></a>
+      </div>
+    </div>
+  </section>
+
   <section id="features" class="band">
     <div class="wrap">
       <h2>Made for the calls you have every day</h2>
       <dl class="features">
         <div><dt>Standups, drafted</dt><dd>Turn your notes into Yesterday, Today and Blockers in one click.</dd></div>
-        <div><dt>Answers that sound like you</dt><dd>Add your role, projects and notes once. Pick a style for standups, meetings, interviews, sales or support, or write your own rules.</dd></div>
-        <div><dt>Your notes, on hand</dt><dd>Paste or import text files. The most useful passages go along with each question.</dd></div>
+        <div><dt>A style for each call</dt><dd>Pick standup, meeting, interview, sales or support, or write your own rules.</dd></div>
+        <div><dt>Your notes, on hand</dt><dd>Import PDF, Word and text files. The most useful passages go along with each question.</dd></div>
         <div><dt>Explain my screen</dt><dd>Press a shortcut and get a plain explanation of what you&rsquo;re looking at.</dd></div>
-        <div><dt>A recap when you hang up</dt><dd>Get a summary, decisions, action items and a draft follow-up email.</dd></div>
+        <div><dt>Notices your meeting</dt><dd>When a Teams, Zoom, Meet or Webex call begins, it asks if you want to start. It never starts by itself.</dd></div>
         <div><dt>A window that stays out of the way</dt><dd>Move it, resize it, fade it, collapse it, or click straight through it.</dd></div>
+        <div><dt>Many languages</dt><dd>Speech to text and answers work in English and many other languages.</dd></div>
+        <div><dt>Yours to keep</dt><dd>Back up everything to one file, or let old calls delete themselves.</dd></div>
       </dl>
     </div>
   </section>
@@ -84,6 +119,20 @@
       <li>Claude Code or ChatGPT Codex, signed in with your own account</li>
       <li>An internet connection for AI answers and a one-time speech model download of about 145&nbsp;MB</li>
     </ul>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap split">
+      <h2>Good to know</h2>
+      <div class="faq">
+        <details><summary>Does a bot join my call?</summary><p>No. MindCue runs on your PC and works with whatever your PC plays, so nothing joins the meeting.</p></details>
+        <details><summary>Do I need an API key?</summary><p>No. Answers come from the Claude Code or ChatGPT Codex app you&rsquo;re already signed in to. Your plan&rsquo;s usage limits apply.</p></details>
+        <details><summary>Can people see it when I share my screen?</summary><p>Yes, unless you turn on the option that keeps MindCue&rsquo;s windows out of screen sharing and recordings. It is off by default. The taskbar button and tray icon can still be seen when you share your whole screen.</p></details>
+        <details><summary>Can the answers be wrong?</summary><p>Yes. They are written by AI and labelled that way. Read them before you say them.</p></details>
+        <details><summary>Can I use it in an interview or an exam?</summary><p>Only where that kind of help is allowed. Ask first, and follow the rules of the interview, school or workplace.</p></details>
+        <details><summary>Is there a Mac or phone version?</summary><p>No, MindCue is for Windows only.</p></details>
+      </div>
+    </div>
   </section>
 
   <section id="access" class="access">
