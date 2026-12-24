@@ -1,5 +1,10 @@
-# MeetMind AI downloads
+# Apps by Muhammad Abubakkar Kaleem
 
-**➡️ Looking for MeetMind AI? See [meetmind-ai-website](https://github.com/abubakkar-kaleem/meetmind-ai-website) or the [website](https://abubakkar-kaleem.github.io/meetmind-ai/).**
+| App | What it does | Website |
+|---|---|---|
+| **MeetMind AI** | Free, private meeting notes for Windows | [Open](https://abubakkar-kaleem.github.io/meetmind-ai/) · [Read more](meetmind-ai/README.md) |
+| **MindCue** | A call copilot for Windows, by invitation | [Open](https://abubakkar-kaleem.github.io/mindcue/) · [Read more](mindcue/README.md) |
 
-This repository only hosts the website files and the installers that the app updates from.
+This repository holds the finished websites and the MeetMind AI installers. It is filled automatically, so changes made here
+by hand are replaced. Found a bug? [Open an issue](https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/issues) and
+say which app it is about. Issues are public, so don't include private content.
