@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="NwdcYzJbve68itQMSaGCcfqu0-4-nxVm-D5I45BcFVI" />
+  <title>MeetMind AI – Free AI Meeting Notes &amp; Transcription for Windows (Private, No Bot)</title>
+  <meta name="description" content="Free AI meeting notetaker for Windows. Records Teams, Zoom and Google Meet calls without a bot, transcribes locally with Whisper, and writes notes with Claude or ChatGPT. No API keys, no telemetry." />
+  <meta name="keywords" content="AI meeting notes, meeting transcription, AI notetaker, Windows, Whisper, local transcription, private, Teams, Zoom, Google Meet, Otter alternative, Granola alternative, Meetily alternative" />
+  <meta name="author" content="Muhammad Abubakkar Kaleem" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://abubakkar-kaleem.github.io/meetmind-ai/" />
+  <meta property="og:site_name" content="MeetMind AI" />
+  <meta property="og:url" content="https://abubakkar-kaleem.github.io/meetmind-ai/" />
+  <meta property="og:title" content="MeetMind AI: your meetings, your AI, your data" />
+  <meta property="og:description" content="Free meeting notetaker for Windows. Local transcription, instant notes, no API keys, no telemetry." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://abubakkar-kaleem.github.io/meetmind-ai/assets/demo-poster.jpg" />
+  <meta property="og:image:alt" content="MeetMind AI showing AI meeting notes with evidence" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#161615" />
+  <link rel="icon" href="assets/icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MeetMind AI",
+    "url": "https://abubakkar-kaleem.github.io/meetmind-ai/",
+    "description": "Free AI meeting notetaker for Windows with local transcription and notes with evidence. No API keys, no telemetry.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Windows 11",
+    "softwareVersion": "0.1.5",
+    "downloadUrl": "https://abubakkar-kaleem.github.io/meetmind-ai/#download",
+    "screenshot": "https://abubakkar-kaleem.github.io/meetmind-ai/assets/screens/notes.png",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Muhammad Abubakkar Kaleem", "url": "https://github.com/abubakkar-kaleem" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="MeetMind AI home">
+        <img src="assets/icon.png" alt="" width="32" height="32" />
+        <span>MeetMind AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Free &middot; for Windows</p>
+        <h1>Meeting notes that stay<br /><em>on your computer.</em></h1>
+        <p class="lead">
+          MeetMind AI records your microphone and call audio, transcribes it on your own PC while the meeting runs,
+          and has notes ready the moment you press Stop. No bot joins your call. No API keys. No telemetry.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-large" data-download href="https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/releases/latest">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9ZM11.4 4.3 21 3v8.5h-9.6V4.3Zm0 15.4L21 21v-8.4h-9.6v7.1Z"/></svg>
+            Download for Windows
+          </a>
+        </div>
+        <p class="release-meta" data-release-meta>Free download</p>
+
+        <div class="demo" id="demo">
+          <div class="demo-tabs" role="tablist" aria-label="Interactive demo">
+            <button role="tab" class="demo-tab active" data-shot="home" aria-selected="true"><span>🏠</span>Home</button>
+            <button role="tab" class="demo-tab" data-shot="notes" aria-selected="false"><span>✨</span>AI notes</button>
+            <button role="tab" class="demo-tab" data-shot="transcript" aria-selected="false"><span>📝</span>Transcript</button>
+            <button role="tab" class="demo-tab" data-shot="ask" aria-selected="false"><span>💬</span>Ask</button>
+            <button role="tab" class="demo-tab" data-shot="todos" aria-selected="false"><span>✅</span>Todos</button>
+          </div>
+          <div class="window">
+            <div class="window-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="window-title">MeetMind AI</span>
+            </div>
+            <div class="window-body">
+              <img class="shot active" data-shot="home" src="assets/screens/home.png" alt="Home: meetings grouped by day with an Ask bar" width="1440" height="900" />
+              <img class="shot" data-shot="notes" src="assets/screens/notes.png" alt="Enhanced notes with topic sections and evidence on every bullet" width="1440" height="900" loading="lazy" />
+              <img class="shot" data-shot="transcript" src="assets/screens/transcript.png" alt="Transcript with speakers and timestamps" width="1440" height="900" loading="lazy" />
+              <img class="shot" data-shot="ask" src="assets/screens/ask.png" alt="Ask across meetings with an AI answer and sources" width="1440" height="900" loading="lazy" />
+              <img class="shot" data-shot="todos" src="assets/screens/todos.png" alt="Todos collected from meetings" width="1440" height="900" loading="lazy" />
+              <img class="popup-float" src="assets/screens/popup.png" alt="Take notes popup" width="300" height="172" loading="lazy" />
+            </div>
+          </div>
+          <p class="demo-caption" data-caption>Your meetings, grouped by day. Ask anything from the bar at the bottom.</p>
+          <p class="demo-hint">Interactive demo · click a tab or let it auto-play · synthetic meetings</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="section video-section">
+      <div class="container">
+        <h2>See it in action</h2>
+        <p class="section-lead">A 30-second tour: open a meeting, check where a note came from, read the transcript, review todos and ask a question.</p>
+        <div class="video-frame">
+          <video src="assets/demo.mp4" poster="assets/demo-poster.jpg" controls muted loop playsinline preload="none" width="1440" height="900"></video>
+        </div>
+      </div>
+    </section>
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Everything you need, nothing you don't</h2>
+        <p class="section-lead">Built for people who want good meeting notes without handing their conversations to another cloud service.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon">&#x1F399;&#xFE0F;</div>
+            <h3>Records any call</h3>
+            <p>Captures your microphone and Windows system audio, so it works with Teams, Zoom, Meet, Slack or any other app. No bot joins the meeting.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x26A1;</div>
+            <h3>Live, local transcription</h3>
+            <p>faster-whisper runs on your own PC while you talk. When you stop, the transcript is already done and basic notes appear in seconds.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F50E;</div>
+            <h3>Notes with evidence</h3>
+            <p>Every bullet links to the transcript lines it came from. Items that the transcript doesn't support are dropped automatically.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x2728;</div>
+            <h3>Your AI, no API keys</h3>
+            <p>For richer notes, MeetMind asks the Claude Code or Codex app you're already signed in to. It uses your own subscription, with nothing extra to pay.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F4AC;</div>
+            <h3>Ask anything</h3>
+            <p>Ask questions across all your meetings and get answers with citations, or draft a follow-up email in one click.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F514;</div>
+            <h3>Never miss a meeting</h3>
+            <p>When a meeting app starts using your mic, a small popup asks "Take notes?". It never starts recording on its own.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x2705;</div>
+            <h3>Todos &amp; decisions</h3>
+            <p>Next steps, owners, due dates, decisions and open questions are pulled out of every meeting and collected in one list.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F4E4;</div>
+            <h3>Export anywhere</h3>
+            <p>Markdown, text, HTML, JSON, CSV, SRT and VTT exports, plus full backups you can restore. Your data is never locked in.</p>
+          </article>
+          <article class="card">
+            <div class="icon">&#x1F4C2;</div>
+            <h3>Import recordings</h3>
+            <p>Drop in WAV, MP3, M4A, MP4, MKV and more, up to 12 hours long, and get the same transcript and notes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Start a meeting</h3>
+            <p>Click <strong>Start</strong> on the popup, use the tray or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>. A small floating pill shows that recording is on.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Talk as usual</h3>
+            <p>MeetMind transcribes on your PC as you go. Type your own notes alongside if you like; they're merged into the final notes.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Press Stop</h3>
+            <p>Basic notes appear instantly. If you've connected Claude or Codex, Enhanced notes with topics, decisions and todos follow shortly.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="privacy" class="section">
+      <div class="container privacy">
+        <div>
+          <h2>Private by design</h2>
+          <p class="section-lead">Your meetings are yours. MeetMind is built so that it doesn't need to see them, and neither does anyone else.</p>
+        </div>
+        <ul class="checks">
+          <li><strong>Audio never leaves your PC.</strong> Recordings and transcripts live in a folder on your computer.</li>
+          <li><strong>No password, no telemetry.</strong> The app has no analytics or crash reporting. It asks for your name and email once, when you first open it.</li>
+          <li><strong>AI only when you say so.</strong> Transcripts go to Claude or Codex only after you accept that provider's data notice, and they run with no tools in an empty folder.</li>
+          <li><strong>Works fully offline.</strong> Basic notes (no AI) are always available, even without a network connection.</li>
+          <li><strong>Clear rules.</strong> Read exactly what stays on your PC and what doesn't in the <a href="privacy/">privacy page</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="download" class="section alt">
+      <div class="container download">
+        <img src="assets/icon.png" alt="" width="72" height="72" />
+        <h2>Download MeetMind AI</h2>
+        <p class="section-lead">Free for 64-bit Windows. No admin rights needed, because it installs just for you.</p>
+        <a class="btn btn-primary btn-large" data-download href="https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/releases/latest">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9ZM11.4 4.3 21 3v8.5h-9.6V4.3Zm0 15.4L21 21v-8.4h-9.6v7.1Z"/></svg>
+          Download for Windows
+        </a>
+        <p class="release-meta" data-release-meta>Free download</p>
+        <p class="small"><a data-checksum-link href="https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/releases/latest/download/SHA256SUMS.txt">SHA-256 checksum</a></p>
+
+        <div class="install-steps">
+          <h3>Installing</h3>
+          <ol>
+            <li>Run the downloaded <code>MeetMind AI_x.y.z_x64-setup.exe</code>.</li>
+            <li>The installer isn't code-signed yet, so Windows SmartScreen may say <em>"Windows protected your PC"</em>. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+            <li>Open MeetMind AI and follow the short setup: choose your language, download the speech model (about 145&nbsp;MB) and optionally connect Claude or Codex.</li>
+          </ol>
+        </div>
+
+        <div class="reqs">
+          <div><span>OS</span>Windows 11, 64-bit (Windows 10 untested)</div>
+          <div><span>Memory</span>About 1&nbsp;GB free for transcription</div>
+          <div><span>Disk</span>About 500&nbsp;MB plus your recordings</div>
+          <div><span>Optional</span>Claude Code or Codex app for Enhanced notes</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq">
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>Is MeetMind AI really free?</summary>
+          <p>Yes. There's no paid tier. The app only asks for your name and email once, when you first open it. Enhanced notes use your own existing Claude or ChatGPT subscription through their official apps; MeetMind never charges you anything.</p>
+        </details>
+        <details>
+          <summary>Do I need an API key or an AI subscription?</summary>
+          <p>No. Without one you still get a full local transcript and Basic notes (no AI). If you already use Claude Code or the ChatGPT Codex app, MeetMind can use it for richer notes. There's no API-key setting at all.</p>
+        </details>
+        <details>
+          <summary>Which meeting apps does it work with?</summary>
+          <p>Any of them. MeetMind records your microphone and the sound your PC plays, so it works with Microsoft Teams, Zoom, Google Meet, Slack, Discord, phone apps and in-person meetings.</p>
+        </details>
+        <details>
+          <summary>Does a bot join my call?</summary>
+          <p>No. Nothing joins the meeting and other participants don't see MeetMind. Please still tell people you're recording: recording laws differ by country and some require everyone's consent.</p>
+        </details>
+        <details>
+          <summary>Which languages are supported?</summary>
+          <p>English works best (the <code>base.en</code> model). Choose <em>Other languages</em> during setup to use the multilingual Whisper model.</p>
+        </details>
+        <details>
+          <summary>Why does Windows show a SmartScreen warning?</summary>
+          <p>The installer isn't code-signed yet, so Windows doesn't recognise the publisher. You can check that the file is genuine against the SHA-256 checksum published with each release.</p>
+        </details>
+        <details>
+          <summary>Does MeetMind update itself?</summary>
+          <p>Yes. The app checks GitHub for a new version when it starts and every few hours, verifies that the update is signed by the project, and installs it when you're not using MeetMind. It never updates during a recording. You can turn this off in <strong>Settings &rarr; About</strong>.</p>
+        </details>
+        <details>
+          <summary>Is there a Mac or Linux version?</summary>
+          <p>Not yet. MeetMind uses Windows audio APIs for system-audio capture.</p>
+        </details>
+        <details>
+          <summary>Where is my data stored, and how do I remove it?</summary>
+          <p>In <code>%APPDATA%\io.github.meetmind.desktop</code> on your PC. Use <strong>Settings &rarr; Delete all data</strong> to remove it, or delete that folder after uninstalling.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="24" height="24" /><span>MeetMind AI</span></a>
+        <p class="small">Designed &amp; developed by Muhammad Abubakkar Kaleem.</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy/">Privacy</a>
+        <a data-issues-link href="https://github.com/abubakkar-kaleem/abubakkar-kaleem.github.io/issues" target="_blank" rel="noopener">Report a bug</a>
+        <a href="mailto:contact.abubakkarkaleem@gmail.com">Contact</a>
+      </div>
+    </div>
+    <p class="container disclaimer">
+      MeetMind AI is an independent project and is not affiliated with Anthropic, OpenAI, Microsoft or any
+      meeting-app vendor. Claude, Codex, ChatGPT, Windows, Teams and Zoom are trademarks of their respective owners.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

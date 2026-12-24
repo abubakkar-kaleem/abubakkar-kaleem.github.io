@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- No outside requests of any kind: the notes only exist in this browser tab. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Shared meeting notes – MeetMind AI</title>
+  <meta name="description" content="Meeting notes shared from MeetMind AI." />
+  <meta property="og:site_name" content="MeetMind AI" />
+  <meta property="og:title" content="Shared meeting notes" />
+  <meta property="og:description" content="Open to read the meeting notes." />
+  <link rel="icon" href="../assets/icon.png" type="image/png" />
+  <link rel="stylesheet" href="share.css" />
+  <script type="module" src="share.js"></script>
+</head>
+<body>
+  <main>
+    <p id="status" role="status">Opening the notes…</p>
+    <article id="notes" hidden>
+      <header>
+        <h1 id="title"></h1>
+        <p id="meta" class="muted"></p>
+        <p id="you" class="muted" hidden></p>
+      </header>
+      <div id="sections"></div>
+      <section id="chat" aria-labelledby="chat-h">
+        <h2 id="chat-h">Chat with this meeting</h2>
+        <p class="muted">Copies the notes and opens your own AI app. Paste there and ask anything.</p>
+        <div class="row">
+          <button type="button" data-open="https://chatgpt.com/">Ask ChatGPT</button>
+          <button type="button" data-open="https://claude.ai/new">Ask Claude</button>
+          <button type="button" id="copy">Copy notes</button>
+        </div>
+        <p id="copied" role="status" class="muted"></p>
+      </section>
+      <details id="transcript" hidden>
+        <summary>Transcript</summary>
+        <div id="lines"></div>
+      </details>
+    </article>
+  </main>
+  <footer class="muted">
+    The notes are stored in the link, not on a server. Anyone with the link can read them.
+    <br />Made with <a href="../">MeetMind AI</a>, free meeting notes for Windows.
+  </footer>
+</body>
+</html>
