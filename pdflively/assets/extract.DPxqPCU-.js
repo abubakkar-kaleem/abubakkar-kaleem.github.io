@@ -1,0 +1,11 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/browser.BAmiIltG.js","assets/rolldown-runtime.DJdMvP4l.js","assets/lib.C08-Puic.js"])))=>i.map(i=>d[i]);
+import{s as e}from"./rolldown-runtime.DJdMvP4l.js";import{K as o,et as n,nt as a,q as i}from"./workflows.B1IsSOgy.js";import{r}from"./pdf.0A2iNVtN.js";import{t}from"./preload-helper.BmMSU_Un.js";async function s(e){let{items:o}=await e.getTextContent(),n=``;for(let e of o)`str`in e&&(n+=e.str+(e.hasEOL?`
+`:``));return n.replace(/[ \t]+\n/g,`
+`).replace(/\n{3,}/g,`
+
+`).trim()}async function c(e){let{unzipSync:o}=await t(async()=>{let{unzipSync:e}=await import(`./browser.BAmiIltG.js`).then(e=>e.t);return{unzipSync:e}},__vite__mapDeps([0,1])),n=0;if(o(e,{filter:e=>(n+=e.originalSize,!1)}),n>314572800)throw new a(`This Word file is too large to open safely.`,`Save the text part as a smaller file and try again.`)}async function l({file:l,info:u},d,f){let p=``;if(u.kind===`pdf`){let e=await r(l);try{let a=[];for(let i=1;i<=e.numPages;i++){n(d);let r=await e.getPage(i);a.push(await s(r)),r.cleanup(),f(i/e.numPages),i%10==0&&await o()}p=a.filter(Boolean).join(`
+
+`)}finally{e.loadingTask.destroy()}if(!p.trim())throw new a(`"${l.name}" has no text inside. It is probably a scan.`,`Use PDF to text (OCR) first, then bring the text file here.`)}else if(u.format===`docx`){let o=await i(l);try{await c(o),p=(await(await t(async()=>{let{default:o}=await import(`./lib.C08-Puic.js`).then(o=>e(o.default,1));return{default:o}},__vite__mapDeps([2,1]))).default.extractRawText({arrayBuffer:o.buffer})).value.replace(/\n{3,}/g,`
+
+`)}catch(e){throw e instanceof a?e:new a(`"${l.name}" could not be opened.`,`It may be damaged or protected with a password.`)}}else{if(l.size>20971520)throw new a(`"${l.name}" is too long to share this way.`,`Choose a text file under 20 MB.`);if(p=await l.text(),u.format===`html`){let e=new DOMParser().parseFromString(p,`text/html`);e.querySelectorAll(`script, style, template, noscript`).forEach(e=>e.remove()),p=(e.body.textContent??``).replace(/[ \t]+/g,` `).replace(/\s*\n\s*/g,`
+`)}}if(f(1),!p.trim())throw new a(`"${l.name}" has no text to share.`);return p.trim()}export{s as n,l as t};

@@ -1,0 +1,1 @@
+import{r}from"./image.CxPbl7qU.js";import{t}from"./pixels.CWvY1Hmz.js";import{a,r as e}from"./shared.DWAR4nHT.js";var i=async([i],n,o)=>{o.progress(.1,`Opening picture`);let s=await e(i),c=r(s);return o.progress(.35,`Adjusting`),c.putImageData(t(c.getImageData(0,0,s.width,s.height),n),0,0),o.progress(.75,`Saving`),[await a(s,i,n,`-adjusted`)]};export{i as run};

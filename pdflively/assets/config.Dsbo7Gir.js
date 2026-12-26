@@ -1,0 +1,1 @@
+import{t}from"./brand.C8nyS5HB.js";({...t});var e=`/pdflively/`.replace(/\/$/,``),n=t=>`${e}${t.startsWith(`/`)?t:`/${t}`}`;export{n,e as t};
