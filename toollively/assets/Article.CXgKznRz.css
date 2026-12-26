@@ -1,0 +1,1 @@
+.article>h2{margin-top:2.5rem;font-size:1.25rem;font-weight:600}.article>:is(p,ul,ol){color:var(--c-ink-2);margin-top:.75rem}.article>ul{padding-inline-start:1.25rem;list-style:outside}.article>ul>li+li{margin-top:.4rem}.article a:not([class]){color:var(--c-accent);text-underline-offset:4px;text-decoration:underline}

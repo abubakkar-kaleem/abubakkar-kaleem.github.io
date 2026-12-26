@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abubakkar-kaleem.github.io/toollively/sitemap.xml

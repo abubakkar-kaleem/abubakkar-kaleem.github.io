@@ -1,0 +1,1 @@
+let e;self.onmessage=t=>{clearInterval(e),t.data&&(e=setInterval(()=>self.postMessage(0),250))};

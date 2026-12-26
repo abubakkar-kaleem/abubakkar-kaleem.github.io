@@ -1,0 +1,1 @@
+var e=(e,t=2,n=0)=>Number.isFinite(e)?new Intl.NumberFormat(`en-US`,{maximumFractionDigits:t,minimumFractionDigits:n}).format(e):`—`,t=(e,t={dateStyle:`long`})=>new Intl.DateTimeFormat(`en-GB`,t).format(e);function n(t){let n=[`B`,`KB`,`MB`,`GB`],r=0,i=t;for(;i>=1e3&&r<n.length-1;)i/=1e3,r++;return`${e(i,+(i<10&&r>0))} ${n[r]}`}export{t as n,e as r,n as t};

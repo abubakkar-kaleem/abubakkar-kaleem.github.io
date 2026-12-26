@@ -1,0 +1,1 @@
+export{n as SearchBox,t as default}from"./SearchBox.BuyH1tPi.js";
